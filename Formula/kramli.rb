@@ -1,25 +1,25 @@
 class Kramli < Formula
   desc "CLI client for the Kramli shopping & todo list app"
   homepage "https://github.com/SpotlightForBugs/kramli-cli"
-  version "0.1.19"
+  version "0.1.20"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.19/kramli-aarch64-apple-darwin.tar.xz"
-      sha256 "72f6b35b9f525d9e09baf1beb694ecde5bb8e4e3b4af89a3b986c7dd435713d4"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.20/kramli-aarch64-apple-darwin.tar.xz"
+      sha256 "91f80f47636cddf8390dcb9498b594a65469105697f39a3391bb50a9fdaf6451"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.19/kramli-x86_64-apple-darwin.tar.xz"
-      sha256 "99b11e3a7c56727eb50b71e990d7f186c04eb5f4aa108150043aa750c8130d32"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.20/kramli-x86_64-apple-darwin.tar.xz"
+      sha256 "a36d241f523090b9e88d1773bbb94fd50b159effbfa869df7b1011a8c0eedb39"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.19/kramli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5f6056cf661c912dc238f46d409a77233b085f2b05317d5eda4735388cc9e5c1"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.20/kramli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3925ea0df19dac0ab99d21153d1912b7fd5469c68536b44d24485c439a088795"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.19/kramli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "495560f10d8ea3e738bec749c2f1ebdbb43f52fba0ffef7cd1b5f49c9c93a8cd"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.20/kramli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2f606c9d63e97ab3e2debbbae88db1aad408ecc57fa974e629b9b6bfe38e721a"
     end
   end
   license "MIT"
@@ -48,10 +48,18 @@ class Kramli < Formula
   end
 
   def install
-    bin.install "kramli" if OS.mac? && Hardware::CPU.arm?
-    bin.install "kramli" if OS.mac? && Hardware::CPU.intel?
-    bin.install "kramli" if OS.linux? && Hardware::CPU.arm?
-    bin.install "kramli" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "kramli"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "kramli"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "kramli"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "kramli"
+    end
 
     install_binary_aliases!
 
