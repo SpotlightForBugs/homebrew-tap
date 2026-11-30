@@ -1,25 +1,25 @@
 class Kramli < Formula
   desc "CLI client for the Kramli shopping & todo list app"
-  homepage "https://github.com/SpotlightForBugs/kramli-cli"
-  version "0.1.21"
+  homepage "https://kram.li/cli"
+  version "0.1.23"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.21/kramli-aarch64-apple-darwin.tar.xz"
-      sha256 "8375cd76f803b31250f9bf9b7016fcdc04bee9fad5961430d1baef4f946d6a80"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.23/kramli-aarch64-apple-darwin.tar.xz"
+      sha256 "01d11a193c74e09c9e5d9a13641837cd9dd314c0d9c0f07ed66976a456ceaf54"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.21/kramli-x86_64-apple-darwin.tar.xz"
-      sha256 "5bead9cbdbdfc29944eb04a179413f27d97e83b48a69b0e5f507a20d05ad223f"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.23/kramli-x86_64-apple-darwin.tar.xz"
+      sha256 "75c39166cc0b89c7f55ffc3cfec0ad58e5b212bcc82fb21bc6657b3fb635227e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.21/kramli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "de03596821c7afc80ea7f5b7c9f46065f5b269f1aa20b9774ad6c68ccd488a60"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.23/kramli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "335d5ec7b5794feb329be9abb24a789480ed4f7760ee42c22db42049360c2324"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.21/kramli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "74f5482c0cff534093ca759be2f4f1bfbc4b7efb30ffe2735c4c865f3f3cd66e"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.23/kramli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9550e2075b9a3c39e1454849e3a3802bba2bd5fb59e79b0501733ad88ba51abb"
     end
   end
   license "MIT"
