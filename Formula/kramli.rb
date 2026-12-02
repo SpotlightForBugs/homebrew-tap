@@ -1,25 +1,25 @@
 class Kramli < Formula
   desc "CLI client for the Kramli shopping & todo list app"
   homepage "https://kram.li/cli"
-  version "0.1.24"
+  version "0.1.25"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.24/kramli-aarch64-apple-darwin.tar.xz"
-      sha256 "c5663c09a73a34b53daaae604a81b8f0da14b10558436e4ee582b5e2fbf9b26d"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.25/kramli-aarch64-apple-darwin.tar.xz"
+      sha256 "1ccb924424fede78888d21b5e231a63788d6dc34a6f2ff03ad64524420314694"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.24/kramli-x86_64-apple-darwin.tar.xz"
-      sha256 "f4171c6da5f453b8f7e6082045ff0c041f80b0306f8240705c173a58fd7de48b"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.25/kramli-x86_64-apple-darwin.tar.xz"
+      sha256 "1b6ece152a295ef8874d7bb18343da8fcbada717692c5096ff4c3732646824f7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.24/kramli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8e3e006dd90d645bc0d3cfcd7207126ecf3736833678a5f38effafb177d8a10b"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.25/kramli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b94893c0cd7477459b241451d35aa22de82ad67a6267a399f7d76394f8314dfa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.24/kramli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "783307e625786d62dffea69d3c28f88faf9cbc05a0a29084d96bf1cc4c715f47"
+      url "https://github.com/SpotlightForBugs/kramli-cli/releases/download/v0.1.25/kramli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0c5db046240226e4370eaf8b0d0136f42bf9b66427ec95fa0ead5bbd652e3f5e"
     end
   end
   license "MIT"
